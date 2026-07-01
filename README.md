@@ -1,6 +1,7 @@
 # 3-DOF Manipulator Inverse Dynamics Solver
 <img width="1000" height="600" alt="TorqueVisualization" src="https://github.com/user-attachments/assets/c4b7f99a-8582-469c-a08a-133f79de0a2d" />
 
+The graph visualizes the Euler-Lagrange dynamics of the 3-DOF arm. The sinusoidal frequency represents the commanded trajectory, while the vertical amplitude hierarchy proves that the base actuators must be sized significantly larger than the distal actuators to counteract the compounded gravitational moments of the kinematic chain
 ## Project Overview
 This repository contains a Python-based inverse dynamics solver for a 3-Degree-of-Freedom (3-DOF) spatial robotic manipulator. The project demonstrates the application of rigid body dynamics to calculate the required joint torques based on link inertia, mass distribution, and gravitational loading across a specified trajectory.
 
