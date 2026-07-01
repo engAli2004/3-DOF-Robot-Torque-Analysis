@@ -21,7 +21,7 @@ $$ \tau = M(q)\ddot{q} + C(q, \dot{q})\dot{q} + G(q) $$
 Where:
 * **$\tau$**: Required torque vector $(3 \times 1)$
 * **$M(q)$**: Mass/Inertia matrix $(3 \times 3)$
-* **$C(q, \dot{q})$**: Coriolis and Centrifugal force matrix $(3 \times 3)$ *(Note: Simplified in this baseline model)*
+* **$C(q, \dot{q})$**: Coriolis and Centrifugal force matrix $(3 \times 3)$ * Simplified *
 * **$G(q)$**: Gravity loading vector $(3 \times 1)$
 * **$q, \dot{q}, \ddot{q}$**: Joint position, velocity, and acceleration vectors
 
