@@ -28,12 +28,3 @@ To establish a baseline analytical model, the following mechanical assumptions a
 1. All robotic links are modeled as perfectly rigid bodies with point masses concentrated at their distal ends.
 2. Internal joint friction, backlash, and actuator rotor inertia are neglected.
 3. The manipulator operates in a standard gravitational field ($g = 9.81 \text{ m/s}^2$).
-
-## Installation & Setup
-
-Ensure you have Python 3.x installed. It is recommended to run this in a virtual environment.
-
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/yourusername/robotic-dynamics-solver.git](https://github.com/yourusername/robotic-dynamics-solver.git)
-   cd robotic-dynamics-solver
