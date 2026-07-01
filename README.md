@@ -1,4 +1,5 @@
 # 3-DOF Manipulator Inverse Dynamics Solver
+<img width="1000" height="600" alt="TorqueVisualization" src="https://github.com/user-attachments/assets/c4b7f99a-8582-469c-a08a-133f79de0a2d" />
 
 ## Project Overview
 This repository contains a Python-based inverse dynamics solver for a 3-Degree-of-Freedom (3-DOF) spatial robotic manipulator. The project demonstrates the application of rigid body dynamics to calculate the required joint torques based on link inertia, mass distribution, and gravitational loading across a specified trajectory.
